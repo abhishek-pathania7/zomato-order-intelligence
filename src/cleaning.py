@@ -38,3 +38,30 @@ def clean_orders(df, log=None):
     df = df[~impossible].reset_index(drop=True)
     log_step(log, "4 remove impossible values", df)
     return df
+
+
+def flag_outliers(train, test):
+    """Add is_value_outlier using IQR fences learned on the training set only."""
+    q1, q3 = train["order_value_inr"].quantile([0.25, 0.75])
+    iqr = q3 - q1
+    low, high = q1 - 1.5 * iqr, q3 + 1.5 * iqr
+    train, test = train.copy(), test.copy()
+    for part in (train, test):
+        outside = (part["order_value_inr"] < low) | (part["order_value_inr"] > high)
+        part["is_value_outlier"] = outside.astype(int)
+    return train, test, (low, high)
+
+
+def impute_train_test(train, test):
+    """Fill missing values with training medians (numbers) and training mode (weather)."""
+    train, test = train.copy(), test.copy()
+    fill = {}
+    for col in ["distance_km", "prep_time_min", "rider_load"]:
+        fill[col] = train[col].median()
+    fill["weather"] = train["weather"].mode()[0]
+    for part in (train, test):
+        for col, value in fill.items():
+            part[col] = part[col].fillna(value)
+    assert train[MISSING_COLS].isna().sum().sum() == 0, "train still has missing values"
+    assert test[MISSING_COLS].isna().sum().sum() == 0, "test still has missing values"
+    return train, test, fill
