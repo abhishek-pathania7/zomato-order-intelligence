@@ -1,0 +1,6 @@
+{
+ "threshold": 0.13,
+ "fn_cost_inr": 120,
+ "fp_cost_inr": 15,
+ "chosen_on": "training out-of-fold probabilities"
+}
