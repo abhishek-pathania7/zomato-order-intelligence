@@ -1,0 +1,42 @@
+{
+ "1": {
+  "question": "I never received the paneer roll I paid for, can I get compensated?",
+  "answer": "Restaurant partners are paid out every Tuesday for orders completed in the previous week.",
+  "your_accuracy_score": null
+ },
+ "3": {
+  "question": "The restaurant already started cooking and I cancelled, what do I get back?",
+  "answer": "An order cancelled before the restaurant accepts it is refunded in full to the original payment method within 5 to 7 working days.",
+  "your_accuracy_score": null
+ },
+ "5": {
+  "question": "The delivery partner is not picking up calls",
+  "answer": "Cash on delivery is not available for orders above INR 3,000.",
+  "your_accuracy_score": null
+ },
+ "7": {
+  "question": "Can I pay cash for a 4,500 rupee party order?",
+  "answer": "Cash on delivery is not available for orders above INR 3,000.",
+  "your_accuracy_score": null
+ },
+ "9": {
+  "question": "How can I change the mobile number linked to my profile?",
+  "answer": "Changing the registered phone number requires an OTP sent to both the old and the new number.",
+  "your_accuracy_score": null
+ },
+ "11": {
+  "question": "I am allergic to peanuts, can the kitchen be told?",
+  "answer": "Customers with a declared allergy can flag it at checkout; the restaurant is notified but cross-contact cannot be guaranteed.",
+  "your_accuracy_score": null
+ },
+ "13": {
+  "question": "What does ZPOL-GC-04 say?",
+  "answer": "Gift cards are valid for 12 months from the date of purchase and cannot be exchanged for cash.",
+  "your_accuracy_score": null
+ },
+ "15": {
+  "question": "On which weekday do partners receive payouts?",
+  "answer": "Restaurant partners are paid out every Tuesday for orders completed in the previous week.",
+  "your_accuracy_score": null
+ }
+}

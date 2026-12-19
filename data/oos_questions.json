@@ -1,0 +1,34 @@
+[
+ {
+  "question": "Do you deliver to London?",
+  "type": "near-domain"
+ },
+ {
+  "question": "Can I order from a restaurant in Dubai?",
+  "type": "near-domain"
+ },
+ {
+  "question": "How much does a delivery partner earn per order?",
+  "type": "near-domain"
+ },
+ {
+  "question": "Do you sell movie tickets in the app?",
+  "type": "near-domain"
+ },
+ {
+  "question": "What is the capital of France?",
+  "type": "far-domain"
+ },
+ {
+  "question": "How do I bake a chocolate cake?",
+  "type": "far-domain"
+ },
+ {
+  "question": "Who won the last cricket world cup?",
+  "type": "far-domain"
+ },
+ {
+  "question": "Explain how a black hole forms.",
+  "type": "far-domain"
+ }
+]
